@@ -7,6 +7,7 @@ updated: 2026-07-30
 order: 40
 icon: book
 tone: blue
+cover: /img/covers/OJT.jpg
 relatedDocs: ["/채용요청서-상신-방법/"]
 ---
 

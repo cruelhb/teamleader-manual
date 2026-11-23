@@ -81,6 +81,76 @@ Landscape composition.
 
 생성 크기는 가로형(예: 1536×1024)으로 만든다. 4:3 이 아니어도 다음 단계에서 가운데를 잘라 맞춘다.
 
+### 문서별 완성 지시문 (그대로 붙여 넣어 쓴다)
+
+위 뼈대의 빈칸을 2장 표대로 채운 것이다. 여섯 장 모두 같은 문장 구조를 써야 화풍이 맞는다.
+주제를 바꾸고 싶으면 첫 줄의 `single centered subject:` 뒤만 고치고 나머지 줄은 그대로 둔다.
+달력·카드·서류처럼 글자가 들어가기 쉬운 물건은 "blank"(빈 칸)를 꼭 붙였다.
+
+**경조사** → `-Name 경조사`
+
+```text
+Minimal soft flat illustration, single centered subject: a white envelope wrapped with a soft rose ribbon, with a single small white flower resting on it; calm and respectful, suitable for both celebrations and condolences.
+Rounded shapes, gentle soft shadow, 2-4 colors based on #e11d48 with white and light gray.
+Solid pastel background #ffe9ee. Subject fits inside the central square, generous empty margins.
+No text, no letters, no numbers, no logos, no people's faces, no emoji style, no glossy effects.
+Landscape composition.
+```
+
+**무급휴가** → `-Name 무급휴가`
+
+```text
+Minimal soft flat illustration, single centered subject: a blank desk calendar page with one day softly highlighted, next to a small rounded travel suitcase.
+Rounded shapes, gentle soft shadow, 2-4 colors based on #16a34a with white and light gray.
+Solid pastel background #e6f7ec. Subject fits inside the central square, generous empty margins.
+No text, no letters, no numbers, no logos, no people's faces, no emoji style, no glossy effects.
+Landscape composition.
+```
+
+**결근** → `-Name 결근`
+
+```text
+Minimal soft flat illustration, single centered subject: a round desk clock beside a blank attendance card with a small check mark shape, suggesting a work attendance record being corrected.
+Rounded shapes, gentle soft shadow, 2-4 colors based on #d97706 with white and light gray.
+Solid pastel background #fff3df. Subject fits inside the central square, generous empty margins.
+No text, no letters, no numbers, no logos, no people's faces, no emoji style, no glossy effects.
+Landscape composition.
+```
+
+**OJT** → `-Name OJT`
+
+```text
+Minimal soft flat illustration, single centered subject: an open book with blank pages, with three small rounded steps rising from it toward a check mark, suggesting step-by-step training for a new employee.
+Rounded shapes, gentle soft shadow, 2-4 colors based on #2563eb with white and light gray.
+Solid pastel background #ebf2ff. Subject fits inside the central square, generous empty margins.
+No text, no letters, no numbers, no logos, no people's faces, no emoji style, no glossy effects.
+Landscape composition.
+```
+
+**채용요청서** → `-Name 채용요청서`
+
+```text
+Minimal soft flat illustration, single centered subject: a clipboard holding a blank form with simple gray lines instead of writing, and a pen leaning on it, suggesting a hiring request document.
+Rounded shapes, gentle soft shadow, 2-4 colors based on #7c3aed with white and light gray.
+Solid pastel background #f1ebff. Subject fits inside the central square, generous empty margins.
+No text, no letters, no numbers, no logos, no people's faces, no emoji style, no glossy effects.
+Landscape composition.
+```
+
+**회식비** → `-Name 회식비`
+
+```text
+Minimal soft flat illustration, single centered subject: two glasses clinking in a toast above a small rounded wallet with a few plain coins, suggesting a team dinner budget.
+Rounded shapes, gentle soft shadow, 2-4 colors based on #0d9488 with white and light gray.
+Solid pastel background #e1f5f2. Subject fits inside the central square, generous empty margins.
+No text, no letters, no numbers, no logos, no people's faces, no emoji style, no glossy effects.
+Landscape composition.
+```
+
+- 동전·시계처럼 숫자가 붙기 쉬운 그림은 결과에 숫자가 끼었는지 꼭 확인하고, 끼었으면 다시 만든다.
+- 목록에 없는 문서는 같은 구조로 지시문을 만들어 쓰고, 쓴 지시문을 사용자에게 보여 준다.
+  이 파일에 덧붙이는 일은 Claude Code 가 한다(Codex 는 이 파일을 고치지 않는다).
+
 ---
 
 ## 4. 저장 절차

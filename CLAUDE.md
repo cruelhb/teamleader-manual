@@ -1,6 +1,6 @@
 # 프로젝트 인수인계 문서
 
-> **Claude Code의 새 세션은 [HANDOFF.md](HANDOFF.md)를 먼저 읽는다.** 2026-11-23 기준
+> **Claude Code의 새 세션은 [HANDOFF.md](HANDOFF.md)를 먼저 읽는다.** 2026-12-16 기준
 > 최근 커밋·배포 상태, 실행 방법, 완료 기능과 다음 작업의 시작 순서를 정리했다.
 > HANDOFF.md → 이 파일 → CONTENT_GUIDE.md 순서로 읽고, 실제 코드와 Git 상태도 확인한다.
 
